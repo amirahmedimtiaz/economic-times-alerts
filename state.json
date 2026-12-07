@@ -722,9 +722,18 @@
     "articleshow:136496230",
     "articleshow:136508192",
     "articleshow:136508622",
-    "articleshow:136515113"
+    "articleshow:136515113",
+    "articleshow:136515564"
   ],
-  "updated_at": "2026-12-07T05:07:12.682095+00:00",
-  "stale_ids": [],
+  "updated_at": "2026-12-07T07:17:59.467386+00:00",
+  "stale_ids": [
+    "articleshow:134787015",
+    "articleshow:134789750",
+    "articleshow:135167621",
+    "articleshow:135324194",
+    "articleshow:135375153",
+    "articleshow:135894597",
+    "articleshow:136464632"
+  ],
   "last_attempted": {}
 }
