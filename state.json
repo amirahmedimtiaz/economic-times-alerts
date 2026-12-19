@@ -793,9 +793,16 @@
     "articleshow:136832472",
     "articleshow:136850849",
     "articleshow:136851802",
-    "articleshow:136852394"
+    "articleshow:136852394",
+    "articleshow:136858460",
+    "articleshow:136862055",
+    "articleshow:136862269",
+    "articleshow:136862366",
+    "articleshow:136862455",
+    "articleshow:136862502",
+    "articleshow:136868833"
   ],
-  "updated_at": "2026-12-19T07:26:25.769979+00:00",
+  "updated_at": "2026-12-19T07:31:13.900923+00:00",
   "stale_ids": [
     "articleshow:134787015",
     "articleshow:134789750",
@@ -806,13 +813,5 @@
     "articleshow:136464632",
     "articleshow:136592335"
   ],
-  "last_attempted": {
-    "articleshow:136858460": "2026-12-19T07:26:23.621471+00:00",
-    "articleshow:136862055": "2026-12-19T07:26:21.325801+00:00",
-    "articleshow:136862269": "2026-12-19T07:26:19.588299+00:00",
-    "articleshow:136862366": "2026-12-19T07:26:17.783019+00:00",
-    "articleshow:136862455": "2026-12-19T07:26:15.961687+00:00",
-    "articleshow:136862502": "2026-12-19T07:26:13.373806+00:00",
-    "articleshow:136868833": "2026-12-19T07:26:10.529980+00:00"
-  }
+  "last_attempted": {}
 }
